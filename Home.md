@@ -10,7 +10,7 @@ The distribution of corsi scores is below:
 
 Fifty percent of players have a corsi between 44% and 55% with the median corsi being exactly 50%.
 
-A graphical association between corsi and goals, primary assists, secondary assists and ice time is below:
+A graphical association between corsi and goals, primary assists, secondary assists and ice time is below. The graphs show the median goals, primary assists, secondary assists and ice time for each corsi value.
 ![Goals vs Corsi](https://user-images.githubusercontent.com/89943672/153680146-b9a24155-50f3-42b7-b2a4-1614f69865d4.jpeg)
 
 ![PAssists vs Corsi](https://user-images.githubusercontent.com/89943672/153680150-f5864c5f-6e22-470f-8a2b-017bf296e89f.jpeg)
