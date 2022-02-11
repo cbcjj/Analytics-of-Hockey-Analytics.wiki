@@ -5,4 +5,17 @@ This project aims to quantify the association between goals, primary assists, se
 There is a positive association between corsi and goals, primary assists, secondary assists and ice time. For every 1% increase in corsi, there is a 0.456, 0.400 and 0.284 increase in the number of goals, primary assists and secondary assists respectively. For every 1% increase in corsi, a player's ice time increases by 1080 seconds though this is across an entire season. All associations are statistically significant and the R^2 for goals, primary assists, secondary assists and ice time respectively are: 0.1759, 0.1741, 0.1481 and 0.064 suggesting corsi is a good predictor, especially given how dynamic the game is.
 
 The distribution of corsi scores is below:
-![](https://lh3.googleusercontent.com/RNmx1Opz0Sc24HIVi7krbiFD_idZfXg_ajigJ3Gvlwk3Nqzj2_6sjxEthITz5qd-RmwxY4jFJyJc5G57xCAkXZ-1xTxpSqX2_3kq6NfR0F7NDA4WS_7oMy6d4CH_ltc6ftsy9khR4mc2_Fj4cDjFwOGVEgizoV8X4yhiL-UI5DpP3T00Xf701wg6ZfMNFkIWx3mSpnh37iGL_251kFsZlfJnr98zLDooIe_amIEPteyDjUUE5-NgdDt8VAYhY-mZd70M4m7WCuyfVqaG1SS0Uwj3hXpNA_zBmumbX5WH7vPAdbxSvQjqAMdDZNCXZmdbv5bg_Of-et_gX5KoWnSFBrJRAU0szA9DsWVZxWwkQURsuX6DKFEdkzjZDAUJ5mDWYlGm12Wdjv60aR45YO7RWRmIh1dJiiGPkCEoAOea72bFypimLLjTCtpve1831T-Pr-tloEwoEpwSxx6Xccw1pSyXXJDD_vrjChmAysdEKuRUFODHmDk-G3Y3_XPp5kGFEZnLF5sURNJriSLWe-ulBfH5C4nGDwXb7Y8418Fb3KBpqTv5Fjth0Ie9bwb1wDNicXX-7JZb-wM4tvdgRZlTMbe7E8l3uuLROhK603rW-jAC5hll0JuOA-k1rVfP5Pu-A7EkkIiU6aswRzVN-ULteBbP2d4ECF0ZEczqpXmcFm9TY54SYlXQyqjRmpYUEe2lhRkrRpaWfAgmEY1qgHXGYGDN=w449-h224-no?authuser=0)
+
+![Corsi Histogram](https://user-images.githubusercontent.com/89943672/153679907-ba90690b-4d3c-4e26-8642-27a270665e7d.jpeg)
+
+Fifty percent of players have a corsi between 44% and 55% with the median corsi being exactly 50%.
+
+A graphical association between corsi and goals, primary assists, secondary assists and ice time is below:
+![Goals vs Corsi](https://user-images.githubusercontent.com/89943672/153679922-7b561823-b170-4af3-8665-8ce14405202a.jpeg)
+
+![PAssists vs Corsi](https://user-images.githubusercontent.com/89943672/153679935-8a8f0133-6341-4f4c-92ad-ec9bada77f71.jpeg)
+
+![SAssists vs Corsi](https://user-images.githubusercontent.com/89943672/153679945-8a7e09a1-b3b1-4c9e-b756-916c7111e833.jpeg)
+
+![Ice Time vs Corsi](https://user-images.githubusercontent.com/89943672/153679950-76afb6bd-a3fe-46e3-9dda-f1ff02b12040.jpeg)
+
